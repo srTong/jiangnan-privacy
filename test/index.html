@@ -24,11 +24,9 @@ function render(){
  t('lang','English','简体中文');
  t('headline','一辆木车，一枝桃花','A cart, a blossom and a promise');
  t('intro','推车过桥，卖花瓣攒钱。第一次走进这座纸上小镇，你能找到阿绫吗？','Trade petals in a paper canal town. Can you find A Ling and bring her a blossom? The story is in Chinese. Feedback in English is welcome.');
- const windowOpen=Date.now()>=Date.parse('2026-12-15T00:00:00+08:00')&&Date.now()<Date.parse('2026-12-22T00:00:00+08:00');
- t('notice','请勿付费。限免排期为 2026 年 12 月 15–22 日。仅在商店显示免费安装时继续，出现价格或付款提示请退出。','Never pay. The promotion is scheduled for Dec 15–22, 2026. Only install when free. Stop if you see any price or payment prompt.');
+ t('notice','《江南旧约》免费下载。封测无需付款，如看到价格或付款提示，请停止操作。','Free to download. No payment is required for this playtest. Stop if you see a price or payment prompt.');
  t('account','全程使用同一个 Google Play 账号。','Use the same Google Play account for every step.');
  document.querySelectorAll('a').forEach((a,i)=>a.textContent=(en?['01　Join the Google Group','02　Become a tester','03　Check for free installation']:['01　加入 Google 群组','02　选择成为测试人员','03　确认免费后安装'])[i]);
- if(!windowOpen){el('install').style.display='none';t('notice','当前暂停新安装，请勿付费。已加入的玩家可继续试玩。','New installs paused. Do not pay. Existing testers can keep playing.')}
  t('help','若无法访问，请检查账号和地区，稍后重试。只加入群组还需完成第二步。','Group membership alone doesn’t enroll you. If unavailable, check your account and region and try again later.');
  t('plan','十四日游记','A fortnight in town');
  t('explain','请连续保留测试资格满 14 天，期间任选几次试玩。以下是可选路线。欢迎在 Google Play 私人反馈中说说哪一步最容易迷路。','Stay opted in for 14 full days. Try a few sessions from this optional route. Tell us where you got stuck through private feedback on Google Play.');
